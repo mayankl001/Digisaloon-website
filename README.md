@@ -1,8 +1,4 @@
 
-  # Premium Startup Landing Page
-
-  This is a code bundle for Premium Startup Landing Page. The original project is available at https://www.figma.com/design/HJn7wh2ZUCWmsXukXSy9Ul/Premium-Startup-Landing-Page.
-
   ## Running the code
 
   Run `npm i` to install the dependencies.
